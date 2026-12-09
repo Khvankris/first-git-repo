@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    padding: 40px;
+}
+
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.main-section{
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+.bg-section__title{
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.example-row{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.example-box{
+    background-color: #85cbd6;
+    color:#fff;
+    padding: 40px 60px;
+    border-radius: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.shadow-basic{
+    box-shadow: 0px 4px 8px rgba(45, 23, 172, 0.2);
+}
+
+.shadow-blur{
+    box-shadow: 15px 15px 30px rgba(45, 23, 172, 0.2);
+}
+
+.shadow-multiple{
+    box-shadow: 
+    0px 4px 8px rgba(45, 23, 172, 0.2),
+    0px 8px 16px rgba(23, 172, 65, 0.841),
+    0px 16px 32px rgba(195, 49, 20, 0.837),
+    0px 32px 48px rgba(149, 165, 24, 0.2);
+}
+
+.shadow-basic-text{
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-glow{
+    text-shadow: 0px 2px 4px rgba(166, 14, 14, 0.622),
+    0px 8px 16px rgba(133, 149, 18, 0.367);
+}
+
+.border-radius{
+    border-radius: 60px 25px 60px 25px;
+}
+
+.border-image{
+    border: 10px solid;
+    border-image: linear-gradient(45deg, #ff6ec4, #7873f5) 1 round;
+}
+
+.outline-effect{
+    outline: 10px solid #6eff90;
+    outline-offset: 10px;
+}
+
+.blur-filter{
+    filter: blur(1px);
+}
