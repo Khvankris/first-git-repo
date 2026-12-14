@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый JavaScript</title>
+    <style>
+        .highlight {
+            background-color: rgba(84, 201, 71, 0.762);
+            color: red;
+            border-radius: 10px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title">Привет, мир!</h1>
+    <button onclick="changeTitle()">Изменить заголовок</button>
+
+    <script>
+        function changeTitle() {
+            // Находим элемент по ID
+            const title = document.getElementById('title');
+
+            // Меняем текст
+            title.textContent = 'Заголовок изменён!';
+
+            // Добавляем CSS-класс
+            title.classList.add('highlight');
+        }
+    </script>
+</body>
+</html>
