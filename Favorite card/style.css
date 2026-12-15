@@ -1,0 +1,11 @@
+.place {
+    max-width: 320px;
+    padding: 24px;
+    border: 2px solid #7f7780;
+    border-radius: 12px;
+}
+
+.place--favorite {
+    border-color: #cd44b9;
+    background-color: #ce3dac2c;
+}
