@@ -9,8 +9,33 @@ button.addEventListener('click', () => {
 const swiper = new Swiper('.swiper', {
     direction: 'horizontal',
     loop: true,
-    navigation:{
-        nextEl: '.swiper-button-next',
-        prevEl: '.swiper-button-prev',
+
+    // autoplay:{
+    //     delay: 3000,
+    //     disableOnInteraction:false,
+    // },
+
+    // effect: 'fade',
+
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
     },
+
+    // navigation:{
+    //     nextEl: '.swiper-button-next',
+    //     prevEl: '.swiper-button-prev',
+    // },
 })
+
+const button1 = document.querySelector('.block-button-prev');
+const button2 = document.querySelector('.block-button-next')
+
+
+button1.addEventListener('click', () => {
+   swiper.slidePrev();
+});
+
+button2.addEventListener('click', () => {
+    swiper.slideNext();
+});

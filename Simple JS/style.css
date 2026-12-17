@@ -33,3 +33,22 @@
 .swiper-button-prev, .swiper-button-next{
     color: white;
 }
+
+.block{
+    width: 100%;
+    height: 100px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.block-button-prev, .block-button-next{
+    color: blue;
+    background: rgb(179, 255, 0);
+    border: none;
+    border-radius: 10px;
+    width: 100px;
+    padding: 10px 20px;
+}
