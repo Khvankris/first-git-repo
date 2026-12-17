@@ -8,7 +8,7 @@ button.addEventListener('click', () => {
 
 const swiper = new Swiper('.swiper', {
     direction: 'horizontal',
-    loop: true,
+    loop: false,
 
     // autoplay:{
     //     delay: 3000,
@@ -22,20 +22,32 @@ const swiper = new Swiper('.swiper', {
         clickable: true,
     },
 
-    // navigation:{
-    //     nextEl: '.swiper-button-next',
-    //     prevEl: '.swiper-button-prev',
+    navigation:{
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
+
+    speed: 1000,
+
+    spaceBetween:20,
+
+    slidesPerView: 3,
+    slidesPerGroup:3,
+    
+    // grid: {
+    //     rows: 2,
+    //     fill: 'row',
     // },
 })
 
-const button1 = document.querySelector('.block-button-prev');
-const button2 = document.querySelector('.block-button-next')
+// const button1 = document.querySelector('.block-button-prev');
+// const button2 = document.querySelector('.block-button-next')
 
 
-button1.addEventListener('click', () => {
-   swiper.slidePrev();
-});
+// button1.addEventListener('click', () => {
+//    swiper.slidePrev();
+// });
 
-button2.addEventListener('click', () => {
-    swiper.slideNext();
-});
+// button2.addEventListener('click', () => {
+//     swiper.slideNext();
+// });

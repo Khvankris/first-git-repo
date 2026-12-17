@@ -28,6 +28,7 @@
     align-items: center;
     background: linear-gradient(to right,#ff7e5f, #feb47b);
     color: white;
+    border-radius: 50px;
 }
 
 .swiper-button-prev, .swiper-button-next{
