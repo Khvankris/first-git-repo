@@ -1,7 +1,7 @@
 const card = document.querySelector('.place');
 const button = document.querySelector('.place__favorite');
 
-button.addEventListener('click',function(){
+button.addEventListener('click',()=>{
     card.classList.toggle('place--favorite');
 
     const isFavorite=
